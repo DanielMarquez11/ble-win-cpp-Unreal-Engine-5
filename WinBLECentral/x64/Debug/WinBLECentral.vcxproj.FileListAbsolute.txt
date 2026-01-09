@@ -1,0 +1,3 @@
+C:\Users\marqu\Downloads\cppwinrt-ble-examples-main (1)\cppwinrt-ble-examples-main\WinBLECentral\x64\Debug\WinBLECentral.vcxproj.MdMergeInputs.cache
+C:\Users\marqu\Downloads\cppwinrt-ble-examples-main (1)\cppwinrt-ble-examples-main\WinBLECentral\x64\Debug\WinBLECentral.vcxproj.cppwinrt_plat.cache
+C:\Users\marqu\Downloads\cppwinrt-ble-examples-main (1)\cppwinrt-ble-examples-main\WinBLECentral\x64\Debug\WinBLECentral.vcxproj.cppwinrt_comp.cache

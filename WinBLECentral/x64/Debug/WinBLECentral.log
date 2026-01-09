@@ -1,0 +1,54 @@
+﻿  pch.cpp
+  main.cpp
+  WinBleCentral.cpp
+C:\Users\marqu\Downloads\cppwinrt-ble-examples-main (1)\cppwinrt-ble-examples-main\WinBLECentral\WinBleCentral.cpp(8,114): warning C4459: declaration of 'b' hides global declaration
+  (compiling source file '/WinBleCentral.cpp')
+      C:\Users\marqu\Downloads\cppwinrt-ble-examples-main (1)\cppwinrt-ble-examples-main\WinBLECentral\WinBleCentral.h(230,23):
+      see declaration of 'b'
+  
+C:\Users\marqu\Downloads\cppwinrt-ble-examples-main (1)\cppwinrt-ble-examples-main\WinBLECentral\WinBleCentral.cpp(8,114): warning C4100: 'b': unreferenced parameter
+  (compiling source file '/WinBleCentral.cpp')
+  
+C:\Users\marqu\Downloads\cppwinrt-ble-examples-main (1)\cppwinrt-ble-examples-main\WinBLECentral\WinBleCentral.cpp(8,63): warning C4100: 'w': unreferenced parameter
+  (compiling source file '/WinBleCentral.cpp')
+  
+C:\Users\marqu\Downloads\cppwinrt-ble-examples-main (1)\cppwinrt-ble-examples-main\WinBLECentral\WinBleCentral.cpp(34,57): warning C4100: 'uuid': unreferenced parameter
+  (compiling source file '/WinBleCentral.cpp')
+  
+C:\Users\marqu\Downloads\cppwinrt-ble-examples-main (1)\cppwinrt-ble-examples-main\WinBLECentral\WinBleCentral.cpp(42,57): warning C4100: 'name': unreferenced parameter
+  (compiling source file '/WinBleCentral.cpp')
+  
+C:\Users\marqu\Downloads\cppwinrt-ble-examples-main (1)\cppwinrt-ble-examples-main\WinBLECentral\WinBleCentral.cpp(51,46): warning C4100: 'deviceIndex': unreferenced parameter
+  (compiling source file '/WinBleCentral.cpp')
+  
+C:\Users\marqu\Downloads\cppwinrt-ble-examples-main (1)\cppwinrt-ble-examples-main\WinBLECentral\WinBleCentral.cpp(63,44): warning C4458: declaration of 'rssiSensitivity' hides class member
+  (compiling source file '/WinBleCentral.cpp')
+      C:\Users\marqu\Downloads\cppwinrt-ble-examples-main (1)\cppwinrt-ble-examples-main\WinBLECentral\WinBleCentral.h(142,9):
+      see declaration of 'WinBleCentral::rssiSensitivity'
+  
+C:\Users\marqu\Downloads\cppwinrt-ble-examples-main (1)\cppwinrt-ble-examples-main\WinBLECentral\WinBleCentral.cpp(69,42): warning C4100: 'shouldIgnore': unreferenced parameter
+  (compiling source file '/WinBleCentral.cpp')
+  
+C:\Users\marqu\Downloads\cppwinrt-ble-examples-main (1)\cppwinrt-ble-examples-main\WinBLECentral\WinBleCentral.cpp(78,27): warning C4477: 'sprintf' : format string '%06x' requires an argument of type 'unsigned int', but variadic argument 6 has type 'uint64_t'
+  (compiling source file '/WinBleCentral.cpp')
+      C:\Users\marqu\Downloads\cppwinrt-ble-examples-main (1)\cppwinrt-ble-examples-main\WinBLECentral\WinBleCentral.cpp(78,27):
+      consider using '%llx' in the format string
+      C:\Users\marqu\Downloads\cppwinrt-ble-examples-main (1)\cppwinrt-ble-examples-main\WinBLECentral\WinBleCentral.cpp(78,27):
+      consider using '%Ix' in the format string
+      C:\Users\marqu\Downloads\cppwinrt-ble-examples-main (1)\cppwinrt-ble-examples-main\WinBLECentral\WinBleCentral.cpp(78,27):
+      consider using '%I64x' in the format string
+  
+C:\Users\marqu\Downloads\cppwinrt-ble-examples-main (1)\cppwinrt-ble-examples-main\WinBLECentral\WinBleCentral.cpp(76,9): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compiling source file '/WinBleCentral.cpp')
+  
+C:\Users\marqu\Downloads\cppwinrt-ble-examples-main (1)\cppwinrt-ble-examples-main\WinBLECentral\WinBleCentral.cpp(78,9): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compiling source file '/WinBleCentral.cpp')
+  
+C:\Users\marqu\Downloads\cppwinrt-ble-examples-main (1)\cppwinrt-ble-examples-main\WinBLECentral\WinBleCentral.cpp(200,59): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/WinBleCentral.cpp')
+  
+C:\Users\marqu\Downloads\cppwinrt-ble-examples-main (1)\cppwinrt-ble-examples-main\WinBLECentral\WinBleCentral.cpp(184,75): warning C4100: 'watcher': unreferenced parameter
+  (compiling source file '/WinBleCentral.cpp')
+  
+  Generating Code...
+  WinBLECentral.vcxproj -> C:\Users\marqu\Downloads\cppwinrt-ble-examples-main (1)\cppwinrt-ble-examples-main\vs\x64\Debug\WinBLECentral.exe

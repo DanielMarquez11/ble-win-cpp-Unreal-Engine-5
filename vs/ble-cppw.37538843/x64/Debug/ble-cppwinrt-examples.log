@@ -1,0 +1,27 @@
+﻿cl : command line  warning D9047: option 'await' has been deprecated and will be removed in a future release.
+      Standard C++ coroutines are available by default in C++20 or later, or use '/await:strict' in earlier language modes.
+  main.cpp
+C:\Users\marqu\Desktop\Sensiks\UnrealProject\ble-win-cpp\vs\TCP.h(62,26): warning C4244: 'argument': conversion from 'int' to 'u_short', possible loss of data
+  (compiling source file '/main.cpp')
+  
+C:\Users\marqu\Desktop\Sensiks\UnrealProject\ble-win-cpp\vs\TCP.h(127,59): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/main.cpp')
+  
+C:\Users\marqu\Desktop\Sensiks\UnrealProject\ble-win-cpp\vs\main.cpp(66,18): warning C4566: character represented by universal-character-name '\u2764' cannot be represented in the current code page (1252)
+  (compiling source file '/main.cpp')
+  
+C:\Users\marqu\Desktop\Sensiks\UnrealProject\ble-win-cpp\vs\main.cpp(66,18): warning C4566: character represented by universal-character-name '\uFE0F' cannot be represented in the current code page (1252)
+  (compiling source file '/main.cpp')
+  
+C:\Users\marqu\Desktop\Sensiks\UnrealProject\ble-win-cpp\vs\main.cpp(56,51): warning C4100: 'sender': unreferenced parameter
+  (compiling source file '/main.cpp')
+  
+C:\Users\marqu\Desktop\Sensiks\UnrealProject\ble-win-cpp\vs\main.cpp(122,15): warning C4456: declaration of 'service' hides previous local declaration
+  (compiling source file '/main.cpp')
+      C:\Users\marqu\Desktop\Sensiks\UnrealProject\ble-win-cpp\vs\main.cpp(101,10):
+      see declaration of 'service'
+  
+C:\Users\marqu\Desktop\Sensiks\UnrealProject\ble-win-cpp\vs\main.cpp(77,47): warning C4100: 'eventArgs': unreferenced parameter
+  (compiling source file '/main.cpp')
+  
+  ble-cppwinrt-examples.vcxproj -> C:\Users\marqu\Desktop\Sensiks\UnrealProject\ble-win-cpp\vs\x64\Debug\ble-cppwinrt-examples.exe

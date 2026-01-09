@@ -1,0 +1,6 @@
+C:\Users\marqu\Downloads\cppwinrt-ble-examples-main (1)\cppwinrt-ble-examples-main\vs\ble-cppw.37538843\x64\Debug\ble-cppwinrt-examples.vcxproj.MdMergeInputs.cache
+C:\Users\marqu\Downloads\cppwinrt-ble-examples-main (1)\cppwinrt-ble-examples-main\vs\ble-cppw.37538843\x64\Debug\ble-cppwinrt-examples.vcxproj.cppwinrt_plat.cache
+C:\Users\marqu\Downloads\cppwinrt-ble-examples-main (1)\cppwinrt-ble-examples-main\vs\ble-cppw.37538843\x64\Debug\ble-cppwinrt-examples.vcxproj.cppwinrt_comp.cache
+C:\Users\marqu\Desktop\Sensiks\UnrealProject\ble-win-cpp\vs\ble-cppw.37538843\x64\Debug\ble-cppwinrt-examples.vcxproj.MdMergeInputs.cache
+C:\Users\marqu\Desktop\Sensiks\UnrealProject\ble-win-cpp\vs\ble-cppw.37538843\x64\Debug\ble-cppwinrt-examples.vcxproj.cppwinrt_plat.cache
+C:\Users\marqu\Desktop\Sensiks\UnrealProject\ble-win-cpp\vs\ble-cppw.37538843\x64\Debug\ble-cppwinrt-examples.vcxproj.cppwinrt_comp.cache
